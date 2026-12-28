@@ -10,26 +10,31 @@
 <body>
 <header><div>
 <h1>Política de privacidad</h1>
-<p>Aplicación Dato Posta. Vigente desde el 23 de diciembre de 2026.</p>
+<p>Aplicación Dato Posta. Vigente desde el 28 de diciembre de 2026.</p>
 </div></header>
 <main>
-<p>Dato Posta es una herramienta de uso propio que sube videos al canal de YouTube <a href="https://www.youtube.com/@datopostaok">@datopostaok</a>. La usa solamente quien administra el canal.</p>
+<p>Dato Posta es una herramienta de uso propio que sube videos al canal de YouTube <a href="https://www.youtube.com/@datopostaok">@datopostaok</a>, consulta sus estadísticas y lee sus comentarios públicos. La usa solamente quien administra el canal.</p>
 
 <h2>Qué datos usa</h2>
-<p>La aplicación usa los Servicios de la API de YouTube. Con la autorización de quien administra el canal, recibe una credencial de Google con un solo permiso: subir videos (<code>youtube.upload</code>). También guarda el identificador de cada video que sube.</p>
-<p>No accede a contraseñas, correos, contactos, historial, comentarios ni datos de quienes miran el canal.</p>
+<p>La aplicación usa los Servicios de la API de YouTube. Con la autorización de quien administra el canal, recibe dos credenciales de Google:</p>
+<ul>
+<li>una para subir videos (<code>youtube.upload</code>);</li>
+<li>otra de solo lectura (<code>yt-analytics.readonly</code> y <code>youtube.readonly</code>), que usa únicamente para consultar las estadísticas de los videos del canal.</li>
+</ul>
+<p>También guarda el identificador de cada video que sube y lee los comentarios públicos del canal. No accede a contraseñas, correos, contactos ni historial, ni busca información sobre quienes comentan.</p>
 
 <h2>Para qué los usa</h2>
-<p>Solo para publicar videos en el canal Dato Posta. No los usa para publicidad, para crear perfiles ni para entrenar modelos de inteligencia artificial.</p>
+<p>Para publicar videos en el canal Dato Posta, elegir mejor los temas y preparar respuestas a los comentarios, que revisa una persona. No los usa para publicidad, para crear perfiles ni para entrenar modelos de inteligencia artificial.</p>
 
 <h2>Dónde se guardan</h2>
-<p>La credencial se guarda en la computadora de quien administra el canal y como secreto cifrado en GitHub, donde corre la aplicación. No se publica en el código.</p>
+<p>Las credenciales se guardan en la computadora de quien administra el canal y como secretos cifrados en GitHub, donde corre la aplicación. No se publican en el código.</p>
+<p>Las estadísticas se guardan en un repositorio privado de GitHub. El texto de los comentarios no se guarda. El informe, con un resumen, el enlace a cada comentario y la respuesta sugerida, se borra a los 30 días.</p>
 
 <h2>Con quién se comparten</h2>
-<p>Fuera de ese guardado en GitHub, solo con Google, al subir cada video. Los datos no se venden ni se ceden. El uso de la información recibida de las API de Google cumple con la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de las API de Google</a>, incluidos los requisitos de uso limitado.</p>
+<p>Con Google, al subir videos y consultar datos, y con GitHub, donde se guardan. El texto de los comentarios públicos, sin el nombre de quien los escribió, se envía a Claude, de <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, para clasificarlos y sugerir respuestas. Los datos no se venden ni se ceden. El uso de la información recibida de las API de Google cumple con la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de las API de Google</a>, incluidos los requisitos de uso limitado.</p>
 
 <h2>Cómo quitar el permiso y borrar los datos</h2>
-<p>El permiso se puede quitar en cualquier momento desde los <a href="https://myaccount.google.com/permissions">permisos de la cuenta de Google</a>. Desde ese momento la credencial deja de servir. Para pedir que se borre lo guardado, alcanza con escribir a <a href="mailto:datoposta.yt@gmail.com">datoposta.yt@gmail.com</a>.</p>
+<p>Los permisos se pueden quitar en cualquier momento desde los <a href="https://myaccount.google.com/permissions">permisos de la cuenta de Google</a>. Desde ese momento las credenciales dejan de servir. Para pedir que se borre lo guardado, alcanza con escribir a <a href="mailto:datoposta.yt@gmail.com">datoposta.yt@gmail.com</a>.</p>
 
 <h2>Este sitio</h2>
 <p>Estas páginas no usan cookies ni herramientas de medición. Están alojadas en GitHub Pages, que puede registrar la dirección IP de las visitas por seguridad.</p>
